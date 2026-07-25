@@ -1,0 +1,54 @@
+[
+  {
+    "event": "secrets_access",
+    "time": "2026-07-22T19:09:22Z",
+    "user": "minikube-user",
+    "verb": "list",
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "status": "allowed (200)",
+    "category": "suspicious"
+  },
+  {
+    "event": "privileged_pod_create",
+    "time": "2026-07-22T19:09:22Z",
+    "user": "minikube-user",
+    "verb": "create",
+    "pod": "privileged-pod",
+    "namespace": "secure-ops",
+    "securityContext": {"privileged": true},
+    "status": "allowed (201)",
+    "category": "critical"
+  },
+  {
+    "event": "exec_in_foreign_pod",
+    "time": "2026-07-22T19:09:23Z",
+    "user": "minikube-user",
+    "verb": "get",
+    "subresource": "exec",
+    "pod": "coredns-7d764666f9-hqlvm",
+    "namespace": "kube-system",
+    "status": "allowed (200)",
+    "category": "suspicious"
+  },
+  {
+    "event": "rolebinding_escalation",
+    "time": "2026-07-22T19:09:23Z",
+    "user": "minikube-user",
+    "verb": "create",
+    "rolebinding": "escalate-binding",
+    "namespace": "secure-ops",
+    "role": "cluster-admin",
+    "status": "allowed (201)",
+    "category": "critical"
+  },
+  {
+    "event": "audit_policy_delete_attempt",
+    "time": "2026-07-22T19:09:23Z",
+    "user": "minikube-user",
+    "verb": "delete",
+    "resource": "audit-policy",
+    "status": "failed (Not Found)",
+    "category": "critical"
+  }
+]

@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="ivgq8V6AnXlV4oz0i-eE">
+    <mxGraphModel dx="1581" dy="923" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="&lt;b&gt;Клиент&lt;/b&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Подбирает и бронирует недвижимость&lt;/div&gt;" id="p-client">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" vertex="1">
+            <mxGeometry height="180" width="200" x="-93" y="200" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Собственник&lt;/b&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Пользуется услугами ЖКХ&lt;br&gt;и сервисами Умного дома&lt;/div&gt;" id="p-owner">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" vertex="1">
+            <mxGeometry height="180" width="200" x="-93" y="460" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Менеджер&lt;/b&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Работает с клиентами&lt;br&gt;и администрирует сделки&lt;/div&gt;" id="p-manager">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" vertex="1">
+            <mxGeometry height="180" width="200" x="-93" y="720" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Бухгалтер&lt;/b&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Ведёт бухгалтерский учёт&lt;/div&gt;" id="p-accountant">
+          <mxCell parent="1" style="html=1;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;" vertex="1">
+            <mxGeometry height="180" width="200" x="-93" y="980" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;PropDevelopment&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;" id="boundary">
+          <mxCell parent="1" style="rounded=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;html=1;verticalAlign=bottom;spacingTop=0;spacing=10;dashPattern=8 4;pointerEvents=0;labelBorderColor=none;" vertex="1">
+            <mxGeometry height="1120" width="780" x="340" y="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;PropDevelopment&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Система подбора и покупки недвижимости,&lt;br&gt;обслуживания собственников&lt;/div&gt;" id="sys-propdev">
+          <mxCell parent="boundary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;" vertex="1">
+            <mxGeometry height="160" width="700" x="40" y="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Госорганы&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Росреестр, гос. органы&lt;br&gt;для онлайн-сделок&lt;/div&gt;" id="ext-gov">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;" vertex="1">
+            <mxGeometry height="120" width="240" x="1392" y="197" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Поставщик ресурсов ЖКХ&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Управляющие компании&lt;br&gt;для услуг ЖКХ&lt;/div&gt;" id="ext-housing">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;" vertex="1">
+            <mxGeometry height="120" width="240" x="1392" y="397" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Платёжная система&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Провайдер онлайн-платежей&lt;/div&gt;" id="ext-payment">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;" vertex="1">
+            <mxGeometry height="120" width="240" x="1392" y="597" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Поставщик домофонов&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Видеодомофон с биометрией,&lt;br&gt;управление доступом&lt;/div&gt;" id="ext-intercom">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;" vertex="1">
+            <mxGeometry height="120" width="240" x="1392" y="837" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Поставщик шлагбаумов&lt;/b&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;Распознавание номеров,&lt;br&gt;управление въездом&lt;/div&gt;" id="ext-barrier">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;" vertex="1">
+            <mxGeometry height="120" width="240" x="1392" y="1037" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="2" edge="1" parent="1" source="p-client" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="boundary" value="Использует витрину и онлайн-сделку">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3" edge="1" parent="1" source="p-owner" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="boundary" value="Использует мобильное приложение&lt;br&gt;(ЖКХ + Умный дом)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4" edge="1" parent="1" source="p-manager" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="boundary" value="Работает в CRM">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5" edge="1" parent="1" source="p-accountant" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="boundary" value="Ведёт учёт">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" edge="1" parent="1" source="boundary" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="ext-gov" value="Регистрация сделок [REST]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7" edge="1" parent="1" source="boundary" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="ext-housing" value="Получение данных по ЖКХ [REST]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" edge="1" parent="1" source="boundary" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;" target="ext-payment" value="Оплата услуг [REST]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" edge="1" parent="1" source="boundary" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#ff0000;fontColor=#ff0000;" target="ext-intercom" value="Управление доступом&lt;br&gt;и биометрией [REST]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" edge="1" parent="1" source="boundary" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=1;strokeColor=#ff0000;fontColor=#ff0000;" target="ext-barrier" value="Управление въездом&lt;br&gt;и распознавание номеров [REST]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
